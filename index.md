@@ -38,6 +38,8 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 
 ## 4. Findings
 
+![Looped wheel bike rack]({{ '/assets/images/typology/T01_looped_wheel.heic' | relative_url }}) 
+
 Communicate your findings in this section. 
 
 You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
