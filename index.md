@@ -37,6 +37,7 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 <section id="findings" class="section-block" markdown="1">
 
 ## 4. Findings
+<img width="344" height="241" alt="image" src="https://github.com/user-attachments/assets/32fd14e5-a37b-41f0-8567-59c28d46fd83" />
 
 ![Looped wheel bike rack]({{ '/assets/images/typology/T01_looped_wheel.heic' | relative_url }}) 
 
