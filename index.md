@@ -38,12 +38,13 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 
 ## 4. Findings
 
-<img width="569" height="394" alt="T01_looped_wheel" src="assets/images/typology" />
-<img width="574" height="386" alt="T02_diamond_wheel" src="https://github.com/user-attachments/assets/858b5a9d-c11b-491e-9051-a7893e933ab8" />
-<img width="557" height="405" alt="T03_u_shaped-wheel" src="https://github.com/user-attachments/assets/b69dd5a4-e107-473f-b8d2-ddb552369dbf" />
-<img width="320" height="396" alt="T04_staggered_post" src="https://github.com/user-attachments/assets/82d0ad3b-37d7-4e4c-b40d-c0b49b0ff22f" />
+<h3>T01 — Looped Wheel Rack</h3>
 
-![Looped wheel bike rack]({{ '/assets/images/typology/T01_looped_wheel.PNG' | relative_url }}) 
+<img src="{{ '/assets/images/typology/T01_looped_wheel.png' | relative_url }}"
+     width="400"
+     alt="Looped wheel bike rack">
+
+<p><em>Figure 1. Looped wheel rack at Carleton University.</em></p>
 
 Communicate your findings in this section. 
 
