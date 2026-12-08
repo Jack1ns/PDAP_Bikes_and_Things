@@ -40,12 +40,9 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 
 <h3>T01 — Looped Wheel Rack</h3>
 
-
-<img src="{{ 'https://github.com/Jack1ns/PDAP_Bikes_and_Things/blob/c81c2eee2e758d7851704980b4fd4657e5087d2c/assets/images/typology/T01_looped_wheel.png' | relative_url }}"
+<img src="assets/images/typology/T01_looped_wheel.png"
      width="400"
      alt="Looped wheel bike rack">
-
-<p><em>Figure 1. Looped wheel rack at Carleton University.</em></p>
 
 Communicate your findings in this section. 
 
