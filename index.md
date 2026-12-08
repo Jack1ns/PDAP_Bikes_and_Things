@@ -39,9 +39,9 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 ## 4. Findings
 
 <h3>T01 — Looped Wheel Rack</h3>
-<img width="437" height="104" alt="image" src="https://github.com/user-attachments/assets/076b266b-1b26-44ce-9ade-2b9e3aebd1c0" />
 
-<img src="{{ https://github.com/user-attachments/assets/images/typology/T01_looped_wheel.png' | relative_url }}"
+
+<img src="{{ https://github.com/Jack1ns/PDAP_Bikes_and_Things/tree/1da41332437599fc8281d3ee4a027277692bc98e/assets/images/typology | relative_url }}"
      width="400"
      alt="Looped wheel bike rack">
 
