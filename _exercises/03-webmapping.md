@@ -23,5 +23,5 @@ The difference between `\_data` and the `data` folder is that the latter is the 
 Without further ado, the map:
 
 {% include map.html
-   data="locations"
+   data="BikeRacks"
    caption="Figure 2: Collection sites plotted from _data/locations.csv (click markers for details)." %}
