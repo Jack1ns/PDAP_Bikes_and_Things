@@ -24,7 +24,26 @@
       popup.appendChild(document.createElement("br"));
       popup.appendChild(document.createTextNode(p.description));
     }
-    markers.push(L.marker([lat, lon]).bindPopup(popup).addTo(map));
+
+const colours = {
+  "Looped wheel rack": "#3478B6",
+  "Diamond wheel rack": "#E19A39",
+  "U-Shaped wheel rack": "#459A70",
+  "Staggered post rack": "#9564B4",
+  "Rectangular rack": "#CA6060",
+  "Bicycle-shaped rack": "#A97E4C",
+  "Multiple styles": "#646B73",
+  "Other": "#D080AE"
+};
+
+markers.push(L.circleMarker([lat, lon], {
+  radius: 7,
+  color: "#ffffff",
+  weight: 1.5,
+  fillColor: colours[p.style] || "#999999",
+  fillOpacity: 0.9
+}).bindPopup(popup).addTo(map));
+
   });
   if (markers.length === 1) {
     map.setView(markers[0].getLatLng(), 13);
