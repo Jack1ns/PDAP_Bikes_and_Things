@@ -26,7 +26,4 @@ Without further ado, the map:
    data="BikeRacks"
    caption="Figure 2: Collection sites plotted from _data/locations.csv (click markers for details)." %}
 
-{% include map_styles.html
-   id="rack-style-map"
-   data="bikeRacks2"
-   caption="Spatial distribution of bicycle rack designs at Carleton University." %}
+
