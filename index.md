@@ -61,32 +61,6 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 ## 4. Findings
 
 
-<h3>T01 — Looped Wheel Rack</h3>
-
-<div style="display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;">
-
-  <div style="flex: 1; min-width: 240px;">
-    <img src="assets/images/typology/T01_looped_wheel.png"
-         width="400"
-         alt="Looped wheel bike rack">
-
-    <p><em>Figure 1. Looped wheel rack.</em></p>
-  </div>
-
-  <div style="flex: 1; min-width: 240px;">
-    <p><strong>Estimated capacity:</strong> 5, 7 or 8 bicycles.</p>
-
-    <p><strong>Physical characteristics:</strong> Add your description here.</p>
-
-    <p><strong>Observations:</strong> Add your fieldwork observations here.</p>
-  </div>
-
-</div>
-
-<hr>
-
-
-<h3>T01 — Looped Wheel Rack</h3>
 
 <img src="assets/images/typology/T01_looped_wheel.png"
      width="400"
