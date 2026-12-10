@@ -16,7 +16,7 @@ I followed the tutorial at...
 
 I was able to add a new website page file. see [Bike Rack Typology](typology.md)  <-- another fail is now that this link does not work on this page. 
 
-I wanted to make typology another option in the navigation bar at the top of the website to go into it because it was the typology section, which is pretty important for understanding all of my data. I tried following the instruction: 
+I wanted to make typology another option in the navigation bar at the top of the website since it is pretty important for understanding all of my data. I tried following the instruction: 
 ```markdown
 ---
 title: "Data Codebook"
