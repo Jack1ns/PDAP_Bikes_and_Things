@@ -12,7 +12,8 @@ I followed the tutorial at...
 
 ## Fails
 
-**Trying to add a new page: **
+<ins>Trying to add a new page:</ins>
+
 I was able to add a new website page file. see [Bike Rack Typology](typology.md)
 and I wanted to make it another option in the navigation bar at the top of the website to go into it because it was the typology section, which is pretty important for understanding all of my data. I tried following the instruction: 
 ```markdown
