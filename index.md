@@ -10,7 +10,11 @@ title: "Communicating Findings"
 
 ## 1. Research Question
 
-State your question of interest clearly here. Why does it matter, and what scope did you set?
+**What can the design, distribution and material traces of bike racks show about the relationship between cyclists and the environment design at Carleton University?**
+
+As someone who uses biking as my main form of transportation, i have familiarized myself with a lot of the different bike racks around Carleton's campus. But until this project i never really thought about what the thing i was locking up to everyday could tell us about people and how they are interacting with the surroundings. 
+
+I wanted to look at bike racks not only as a pieces of the infrastructure but also as objects that people are interacting with. I am thinking that their design, location, conditions and surrounding material traces might be able to give hints into how people are and have been using these spaces. Bike racks dont just define a parking space they are also transition points between biking and walking connecting the different movement possibilities and combinations around campus.
 
 </section>
 
@@ -18,12 +22,23 @@ State your question of interest clearly here. Why does it matter, and what scope
 
 ## 2. Data Collection Strategy & Tool
 
+For this project i wanted to make a recording sheet with Kobo Toolbox like we experimented with and used at billings bridge to collect information about bike parking spots across Carleton University.
+
 Explain how you designed and built your collection strategy/tool (stored in [`tools/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/tools)).
 
-* **Source / target:** ...
-* **Tool built:** ...
-* **Collection rules / scope:** ...
+My recording sheet was designed to collet info about: 
 
+- Location and surrounding buildings
+- Bike rack design and their estimated capacity
+- Accessibility
+- Number of bikes parked and locks left behind
+- the physical condition and other traces around the racks
+- Photographs and other observation that might not have been included in the sheet
+
+The recording sheet incorporated as much info as i could think of in order to keep possibilities and potential observations open. 
+The sheet went through a couple changes as i was collecting data. The biggest thing i realized after its first use was how i had not classified the and researched the actual characteristics of the bike racks themselves before creating the recording sheet. This ended up being a really useful realization and made me create my own classification system based on what i was observing in the field. 
+
+This issue made me think back to the gravestone recording from billings bridge with how detailed the recordings were showing how important it is to have consistent and detailed categories when recording. 
 </section>
 
 <section id="data" class="section-block" markdown="1">
