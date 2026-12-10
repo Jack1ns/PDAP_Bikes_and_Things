@@ -33,10 +33,11 @@ My recording sheet was designed to collet info about:
 - Accessibility
 - Number of bikes parked and locks left behind
 - the physical condition and other traces around the racks
-- Photographs and other observation that might not have been included in the sheet
+- Photographs and other observations that might not have been included in the sheet
 
-The recording sheet incorporated as much info as i could think of in order to keep possibilities and potential observations open. 
-The sheet went through a couple changes as i was collecting data. The biggest thing i realized after its first use was how i had not classified the and researched the actual characteristics of the bike racks themselves before creating the recording sheet. This ended up being a really useful realization and made me create my own classification system based on what i was observing in the field. 
+The recording sheet incorporated as much info as I could think of in order to keep possibilities and potential observations open. 
+The sheet went through a couple of changes as I was collecting data. The biggest thing I realized after its first use was how I had not classified and researched the actual characteristics of the bike racks themselves before creating the recording sheet. This ended up being a really useful realization and made me create my own classification system based on what I was observing in the field. 
+For the bike rack typology, see [Bike Rack Typology](typology.md).
 
 This issue made me think back to the gravestone recording from billings bridge with how detailed the recordings were showing how important it is to have consistent and detailed categories when recording. 
 </section>
@@ -45,11 +46,11 @@ This issue made me think back to the gravestone recording from billings bridge w
 
 ## 3. Data Collection & Transformation
 
-My reviewed dataset has 38 observations over 34 different bicycle parking locations, this includes return visits. 
+My reviewed dataset has 38 observations over 34 different bicycle parking locations; this includes return visits. 
 
-The data i collected through Kobo Toolbox needed a couple transformations before it could be used for the finale analysis work. I had to fix coordinate issues i ran into, fix earlier entries that adding new entries to the toolbox brought up and fixing bike capacity estimates.  
+The data I collected through Kobo Toolbox needed a couple of transformations before it could be used for the final analysis work. I had to fix coordinate issues I ran into, fix earlier entries that adding new entries to the toolbox brought up and fix bike capacity estimates.  
 
-I then used excel to help organize and sort everything and create some graphs as well. I also used excel to calculate occupancy of racks and tried calculating the chi-squared test. With excel i also was able to transform the data into CSV files so that i could use the data in the interactive map and network analysis.
+I then used Excel to help organize and sort everything and create some graphs as well. I also used excel to calculate occupancy of racks and tried calculating the chi-squared test. With Excel I also was able to transform the data into CSV files so that I could use the data in the interactive map and network analysis.
 
 Both the original and processed datasets are in the GitHub repository. A more in depth explanation of the decisions, difficulties and limits i had with this data can be found in paradata. 
 Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/data/raw)) and how your transformation workflow ([`scripts/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/scripts)) produced [`_data/findings_summary.csv`]({{ site.github.repository_url }}/blob/{{ site.github.source.branch | default: 'main' }}/_data/findings_summary.csv).
