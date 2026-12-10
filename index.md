@@ -45,6 +45,13 @@ This issue made me think back to the gravestone recording from billings bridge w
 
 ## 3. Data Collection & Transformation
 
+My reviewed dataset has 38 observations over 34 different bicycle parking locations, this includes return visits. 
+
+The data i collected through Kobo Toolbox needed a couple transformations before it could be used for the finale analysis work. I had to fix coordinate issues i ran into, fix earlier entries that adding new entries to the toolbox brought up and fixing bike capacity estimates.  
+
+I then used excel to help organize and sort everything and create some graphs as well. I also used excel to calculate occupancy of racks and tried calculating the chi-squared test. With excel i also was able to transform the data into CSV files so that i could use the data in the interactive map and network analysis.
+
+Both the original and processed datasets are in the GitHub repository. A more in depth explanation of the decisions, difficulties and limits i had with this data can be found in paradata. 
 Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/data/raw)) and how your transformation workflow ([`scripts/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/scripts)) produced [`_data/findings_summary.csv`]({{ site.github.repository_url }}/blob/{{ site.github.source.branch | default: 'main' }}/_data/findings_summary.csv).
 
 </section>
