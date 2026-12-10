@@ -1,5 +1,6 @@
 ---
 title: "Bike Rack Typology"
+permalink: /racktypology/
 nav_title: "Rack Typology"
 ---
 
