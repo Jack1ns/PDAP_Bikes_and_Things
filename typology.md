@@ -36,7 +36,7 @@ The following six types are my own working categories, rather than official manu
 
 **Physical characteristics:** Angular, diamond-shaped metal supports provide spaces for bicycle wheels. I observed versions with seven or thirteen bars.
 
-**Field observations:** Although bicycles can approach this type of rack from both sides, a wheel occupying a space can prevent another bicycle from using the same space from the opposite side. I therefore estimated capacity without counting each wheel space twice.
+**Field observations:** Although bicycles can approach this type of rack from both sides, a wheel occupying a space can prevent another bicycle from using the same space from the opposite side. I estimated capacity without counting each wheel space twice.
 
 ---
 
@@ -48,7 +48,7 @@ The following six types are my own working categories, rather than official manu
 
 **Physical characteristics:** A series of tall U-shaped supports, with angled bars on the examples I examined.
 
-**Field observations:** Some of these racks appeared to be in good condition, while others were among the most visibly worn racks I encountered. The angled supports appear to help separate bicycles approaching from different sides, although I did not formally test this.
+**Field observations:** Some of these racks appeared to be in good condition, but others were some of the most visibly worn racks I saw. The angled supports help separate bicycles coming in from different sides.
 
 ---
 
@@ -60,7 +60,7 @@ The following six types are my own working categories, rather than official manu
 
 **Physical characteristics:** Three posts, each with two wheel holders at different heights.
 
-**Field observations:** This design appeared relatively modern to me. The raised and lowered wheel holders may help prevent handlebars from interfering with one another. I noticed this design in more recently developed areas, but did not verify installation dates.
+**Field observations:** This design appeared modern to me. The raised and lower wheel holders might help prevent handlebars from interfering with one another. I noticed this design in more recently developed areas of campus..
 
 ---
 
@@ -70,9 +70,9 @@ The following six types are my own working categories, rather than official manu
 
 **Estimated capacity per unit:** 2 bicycles.
 
-**Physical characteristics:** A simple rectangular metal frame fixed to the ground. Individual units can be installed in groups.
+**Physical characteristics:** A simple rectangular metal frame attached to the ground. Individual units can be installed in groups.
 
-**Field observations:** I noticed that bicycles could fall over relatively easily when parked at this type of rack. I estimated up to two bicycles per unit, rather than counting an entire group as one rack unit.
+**Field observations:** I noticed that bicycles could fall over easily when parked at this type of rack. I estimated at two bicycles per unit, instead of counting an entire group as one rack unit.
 
 ---
 
@@ -82,9 +82,9 @@ The following six types are my own working categories, rather than official manu
 
 **Estimated capacity per unit:** 2 bicycles.
 
-**Physical characteristics:** A decorative metal frame in the outline of a bicycle.
+**Physical characteristics:** A metal frame in the outline of a bicycle.
 
-**Field observations:** This was a less common design in my survey. I mainly noticed examples toward the Bronson Avenue side of campus. I estimated that one or two bicycles could be parked at each unit.
+**Field observations:** This was a less common design in my survey. I mostly noticed examples toward the Bronson Avenue side of campus. I estimated that one or two bicycles could be parked at each rack.
 
 ---
 
@@ -99,17 +99,19 @@ The following six types are my own working categories, rather than official manu
 | T05 | Rectangular rack | 2 |
 | T06 | Bicycle-shaped rack | 2 |
 
-A parking location may contain several individual rack units. Where I could identify the units and sizes, I used their estimated capacities to inform the total capacity recorded for the location. These are working estimates, not verified manufacturer specifications or measured maximum capacities.
+A parking location might contain multiple individual rack units. I used the racks' estimated capacities to come up with the total capacity recorded for the location. These are estimates, and might not be the actual capacity of the bike racks or  the locations they are in.
 
-In my location-level dataset, I also used **Multiple styles** for parking locations containing more than one rack design and **Other** for designs not represented by the six categories. These are recording categories, not additional physical rack types. The frequency analysis counts surveyed parking locations rather than individual rack units.
+In my datasets and rack style recordings, I also included an option of "Multiple styles" to help define when a location has more than one style per location.
 
 ## Limitations and implications
 
-Estimating capacity was more difficult than I originally expected. Bicycle size, handlebars, the direction bicycles are parked, spacing between racks and the way people lock their bicycles can all affect how many bicycles can actually fit. My classification and capacity rules were developed during fieldwork rather than before it, so they also affected how I reviewed earlier entries.
+Estimating capacity was more difficult than I originally thought it would be. Bicycle size, handlebars, the direction bicycles are parked, spacing between racks and the way people lock their bicycles all affect how many bikes can actually fit. My classification and capacity rules were made during fieldwork rather than before it, so they also affected the results and how I used my earlier entries.
 
-Some racks appeared newer than others, but their appearance and physical condition are not enough to establish their age. I did not collect reliable installation dates, so the typology should not be interpreted as a chronological sequence.
+Some racks appeared newer than others, but their appearance and physical condition are not enough to determine their age. 
 
-This classification system helped turn my observations into categories that could be compared in Excel and mapped in GIS. At the same time, it simplified the variation that exists between individual racks, particularly at locations with multiple styles.
+The rack style and estimated capacity could have been improved by being able to include how many racks a given location has and their size. Instead, this information ended up being put into the "anything interesting" section of my data collection, which resulted in it being a lot harder to use. If I were to redesign and retake all my data, this would be an important inclusion in a new collection sheet.
+
+This classification system helped turn my observations into categories that could be compared in Excel and mapped in GIS. 
 
 ## Sources and documentation
 
