@@ -19,6 +19,7 @@ The following six types are my own working categories, rather than official manu
 ## T01 — Looped Wheel Rack
 
 ![Example of a looped wheel rack]({{ 'assets/images/typology/T01_looped_wheel.png' | relative_url }})
+![Chart description]({{ 'assets/images/typology/T01_looped_wheel.png' | relative_url }})
 
 **Estimated capacity per unit:** Small = 5, medium = 7, large = 8 bicycles.
 
