@@ -18,8 +18,7 @@ The following six types are my own working categories, rather than official manu
 
 ## T01 — Looped Wheel Rack
 
-![Example of a looped wheel rack]({{ 'assets/images/typology/T01_looped_wheel.png' | relative_url }})
-![Chart description]({{ 'assets/images/typology/T01_looped_wheel.png' | relative_url }})
+![Example of a looped wheel rack](assets/images/typology/T01_looped_wheel.png)
 
 **Estimated capacity per unit:** Small = 5, medium = 7, large = 8 bicycles.
 
@@ -31,7 +30,7 @@ The following six types are my own working categories, rather than official manu
 
 ## T02 — Diamond Wheel Rack
 
-![Example of a diamond wheel rack]({{ 'assets/images/typology/T02_diamond_wheel.png' | relative_url }})
+![Example of a diamond wheel rack](assets/images/typology/T02_diamond_wheel.png)
 
 **Estimated capacity per unit:** Small = 8, large = 14 bicycles.
 
@@ -43,7 +42,7 @@ The following six types are my own working categories, rather than official manu
 
 ## T03 — U-Shaped Wheel Rack
 
-![Example of a U-shaped wheel rack]({{ 'assets/images/typology/T03_u_shaped_wheel.png' | relative_url }})
+![Example of a U-shaped wheel rack](assets/images/typology/T03_u_shaped_wheel.png)
 
 **Estimated capacity per unit:** 9 bicycles.
 
