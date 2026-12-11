@@ -100,7 +100,7 @@ You might also wish to create a table summarizing your findings; the table below
 </table>
 
 <!-- To add a chart uploaded to assets/images/, uncomment and update the filename:
-![Chart description]({{ '/assets/images/my-chart.png' | relative_url }})
+![Chart description]({{ 'assets/images/my-chart.png' | relative_url }})
 -->
 
 </section>
