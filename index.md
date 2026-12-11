@@ -61,7 +61,7 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 
 ## 4. Findings
 
-# Bicycle Rack Classification and Design
+### Bicycle Rack Classification and Design
 
 One of my first challenges I had was identifying and being able to classify the different styles of bike racks across campus in an organized and simple way. I had first included a recording sheet that did not fully incorporate the different types of racks around campus and was far too broad. 
 
@@ -69,13 +69,33 @@ This made me want to develop my own typology of the six different bike rack desi
 
 See the typology here: [Bike Rack Typology](typology.md).
 
-# Frequency of Bicycle Rack Design
+### Frequency of Bicycle Rack Design
 
 From the 34 bike rack locations recorded, the most common design was the looped wheel rack, being recorded at 13 different locations excluding locations with multiple styles. 7 of the locations had multiple styles, meaning not all locations could be equally represented as just one design. 
 
 In the graph, it is representing the number of surveyed parking locations associated with each classification and not the total number of each bike rack. 
 
 ![Chart description](/assets/images/Findings/Graph1_Distribution_of_Designs.png)
+
+
+### Spatial Distribution of Bicycle Parking
+
+One of the things I was interested in looking at was how different styles of bike racks were distributed across campus. Using coordinates I collected through Kobo Toolbox, I was able to put the points into the embedded web map code to make an interactive map of all of the racks I collected data on across campus and included their characteristics. 
+
+
+{% include map.html
+   data="BikeRacks"
+   caption="Interactive map of surveyed bicycle parking locations at Carleton University _data/BikeRacks.csv (click markers for details)." %}
+
+I then used ArcGIS Pro to create more detailed maps that let you visualize the different details of the data collected.
+
+
+
+
+
+
+
+
 
 
 You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
