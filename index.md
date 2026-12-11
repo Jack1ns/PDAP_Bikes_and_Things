@@ -125,6 +125,25 @@ I also wanted to look into if covered bike rack locations looked to be more used
 
 Covered racks had an average occupancy of 20.8% compared to 15.5% at uncovered locations, which is a 5.3 percent difference. Since I collected my data later in the year, I thought it would influence where people parked a lot more. 
 
+![Sheltered bicycle racks and public accessibility](assets/images/Findings/Map4_Sheltered_and_Private_BikeRacks.png)
+*Map 4. Distribution of sheltered and uncovered Bike Parking locations, showing secure bicycle compounds with restricted access.*
+
+I also decided to map covered and uncovered locations as well as highlight which locations are secure bicycle compounds. This helps show how accessibility comes into play and how bike racks can exist but people might not be able to access them. 
+
+
+### 4.4 Locks as Material Traces of Human Activity
+
+Through my recordings I noticed a lot of bike racks that had old locks attached to them. This was something I've always noticed, but when thinking in terms of this project, it's a record of human activity at that site. Some of these locks appeared to be really old as well. 
+
+Over the 34 first visits i had to bike racks i recorded 153 bikes parked and 42 locks left behind. 
+
+
+
+
+
+
+
+
 
 
 You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
