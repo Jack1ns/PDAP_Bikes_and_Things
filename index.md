@@ -75,7 +75,7 @@ From the 34 bike rack locations recorded, the most common design was the looped 
 
 In the graph, it is representing the number of surveyed parking locations associated with each classification and not the total number of each bike rack. 
 
-![Chart description]({{ /assets/images/Findings/Graph1_Distribution_of_Designs.png | relative_url }})
+![Chart description](/assets/images/Findings/Graph1_Distribution_of_Designs.png)
 
 
 You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
