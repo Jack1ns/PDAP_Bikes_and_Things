@@ -12,9 +12,9 @@ title: "Communicating Findings"
 
 **What can the design, distribution and material traces of bike racks show about the relationship between cyclists and the environment design at Carleton University?**
 
-As someone who uses biking as my main form of transportation, i have familiarized myself with a lot of the different bike racks around Carleton's campus. But until this project i never really thought about what the thing i was locking up to everyday could tell us about people and how they are interacting with the surroundings. 
+As someone who uses biking as my main form of transportation, I have familiarized myself with a lot of the different bike racks around Carleton's campus. But until this project i never really thought about what the thing I was locking up to every day could tell us about people and how they are interacting with the surroundings. 
 
-I wanted to look at bike racks not only as a pieces of the infrastructure but also as objects that people are interacting with. I am thinking that their design, location, conditions and surrounding material traces might be able to give hints into how people are and have been using these spaces. Bike racks dont just define a parking space they are also transition points between biking and walking connecting the different movement possibilities and combinations around campus.
+I wanted to look at bike racks not only as pieces of the infrastructure but also as objects that people are interacting with. I am thinking that their design, location, conditions and surrounding material traces might be able to give hints into how people are and have been using these spaces. Bike racks dont just define a parking space; they are also transition points between biking and walking, connecting the different movement possibilities and combinations around campus.
 
 </section>
 
@@ -96,7 +96,7 @@ I then used ArcGIS Pro to create more detailed maps that let you visualize the d
 The looped wheel rack was found all over campus, but other styles that were less common appeared in more concentrated areas. I am interested in whether the differences show the different time periods in which development around campus happened. It is hard to determine such a thing without having the rack installation dates.
 
 #### Distribution of Bicycle Parking Capacity
-![Distribution of bicycle parking capacity](aassets/images/Findings/Map3_bike_rack_capacity_vs_locks_left.png)
+![Distribution of bicycle parking capacity](assets/images/Findings/Map3_bike_rack_capacity_vs_locks_left.png)
 *Map 2. Estimated bicycle parking capacity at surveyed locations, represented by differently sized circles.*
 
 This map helps show how parking capacity of racks is unevenly distributed across campus. The largest location is near athletics and could hold roughly 112 bicycles, with some of the smallest locations only being able to hold two bikes. This is a good look into how the potential movement of people around campus might influence the style and amount of biking infrastructure seen in specific locations. 
