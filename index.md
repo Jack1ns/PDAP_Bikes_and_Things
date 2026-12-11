@@ -133,18 +133,32 @@ I also decided to map covered and uncovered locations as well as highlight which
 
 ### 4.4 Locks as Material Traces of Human Activity
 
-Through my recordings I noticed a lot of bike racks that had old locks attached to them. This was something I've always noticed, but when thinking in terms of this project, it's a record of human activity at that site. Some of these locks appeared to be really old as well. 
+During my recordings, I noticed a lot of bike racks that had old locks attached to them. This was something I've always noticed, but when thinking in terms of this project, it's a record of human activity at that site. Some of these locks appeared to be really old as well. 
 
-Over the 34 first visits i had to bike racks i recorded 153 bikes parked and 42 locks left behind. 
+Over the 34 first visits I had to bike racks, I recorded 153 bikes parked and 42 locks left behind. 
 
+#### Parking Capacity and the Presence of Locks
 
+I wanted to look into whether larger bike parking areas were more likely to have locks left behind. To look into this, I would have to divide the locations into categories based on the estimated capacity I gave them. I found the median of 15 bikes and made one smaller and larger group with the smaller locations having less than 15 bikes and the larger having more than 15 bike capacity. I then incorporated the chi-squared test in Excel using the first 33 bike-visit data points.
 
+![Presence of locks by parking capacity](assets/images/Findings/Graph3_Left_Locks_Based_on_Capacity.png)
+*Figure 4. Percentage of smaller and larger bike parking locations*
 
+My findings showed that 50% of larger bike rack locations had locks around compared to 35.3% of the smaller locations. The chi-squared test unfortunately did not produce statistically significant results (χ² = 0.730, df = 1, p = 0.393). these results show that there is not enough statistical evidence to define an association between these categories.
 
+![Bike rack capacity compared to locks left behind](assets/images/Findings/Map3_bike_rack_capacity_vs_locks_left.png)
+*Map 3. Bike rack parking capacity represented by circle size, and the recorded number of locks left behind.*
 
+Mapping these two data points together let me look into the relationship between the two. looking at the locaton with a capacity of 1112 bikes had 16 locks left behind, but other locations with a capacity of 100 had no locks left behind. it was interesting to see that larger parking spaces did not directly relate with locks left behind. 
 
+### 4.5 Exploring Relationships Through Network Analysis
 
+After the Novemeber 9 lectures and practices on archaeological and social netowrks i wanted to look into whether the network analyss tool could help show any relationships within my datasets.
 
+#### First Attempt: Transportation Routes
+the first network i tried was wih connecting bike parking locations to the different types of transportation types they were close to. I used power query in excel to transfrom my data into a source target CSV file to make sure it was in the right format to upload into the network navigator. 
+
+![Initial transportation route network](assets/images/Findings/route_network.png)
 
 You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
 
