@@ -149,16 +149,37 @@ My findings showed that 50% of larger bike rack locations had locks around compa
 ![Bike rack capacity compared to locks left behind](assets/images/Findings/Map3_bike_rack_capacity_vs_locks_left.png)
 *Map 3. Bike rack parking capacity represented by circle size, and the recorded number of locks left behind.*
 
-Mapping these two data points together let me look into the relationship between the two. looking at the locaton with a capacity of 1112 bikes had 16 locks left behind, but other locations with a capacity of 100 had no locks left behind. it was interesting to see that larger parking spaces did not directly relate with locks left behind. 
+Mapping these two data points together let me look into the relationship between the two. Looking at the location with a capacity of 1112 bikes had 16 locks left behind, but other locations with a capacity of 100 had no locks left behind. It was interesting to see that larger parking spaces did not directly relate to locks left behind. 
 
 ### 4.5 Exploring Relationships Through Network Analysis
 
-After the Novemeber 9 lectures and practices on archaeological and social netowrks i wanted to look into whether the network analyss tool could help show any relationships within my datasets.
+After the November 9 lectures and practices on archaeological and social networks, I wanted to look into whether the network analysis tool could help show any relationships within my datasets.
 
 #### First Attempt: Transportation Routes
-the first network i tried was wih connecting bike parking locations to the different types of transportation types they were close to. I used power query in excel to transfrom my data into a source target CSV file to make sure it was in the right format to upload into the network navigator. 
+the first network i tried was wih connecting bike parking locations to the different types of transportation they were close to. I used Power Query function in Excel to change my data into a CSV file to make sure it was in the right format to upload into the Network Navigator. 
 
 ![Initial transportation route network](assets/images/Findings/route_network.png)
+
+The network contained 33 parking locations, three recorded route types and 52 relationships. Even though I was able to make a network i realized that this network did not actually provide me with much useful information that wasn't already observable with a graph because walking paths were associated with most parking locations. because of this the network was made up of a small amount of route types. 
+
+#### Second Attempt: Material Traces and Characteristics
+
+After the first attempt and realizing that I needed more connections, I made another network using 13 material traces and characteristics that I had recorded. I used locks, damage, accessibility barriers, and other physical evidence, but I did not use my daily ground conditions because I realized I did not do enough observations for that to make or be a significant variable and connection. 
+
+![network of parking locations and recorded characteristics](assets/images/Findings/material_trace_network.png)
+
+The second network had 26 parking locations, 13 characteristics and 69 relationships. I did not include 8 of my recorded locations because they did not make any connections. 
+
+| Network metric | Result |
+|---|---:|
+| Parking location nodes | 26 |
+| Characteristic nodes | 13 |
+| Edges | 69 |
+| Average degree of parking locations | 2.65 |
+| Bipartite network density | 20.41% |
+
+
+
 
 You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
 
