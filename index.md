@@ -96,7 +96,7 @@ I then used ArcGIS Pro to create more detailed maps that let you visualize the d
 The looped wheel rack was found all over campus, but other styles that were less common appeared in more concentrated areas. I am interested in whether the differences show the different time periods in which development around campus happened. It is hard to determine such a thing without having the rack installation dates.
 
 #### Distribution of Bicycle Parking Capacity
-![Distribution of bicycle parking capacity](assets/images/Findings/Map2_BikeRackCapacity.png)
+![Distribution of bicycle parking capacity](aassets/images/Findings/Map3_bike_rack_capacity_vs_locks_left.png)
 *Map 2. Estimated bicycle parking capacity at surveyed locations, represented by differently sized circles.*
 
 This map helps show how parking capacity of racks is unevenly distributed across campus. The largest location is near athletics and could hold roughly 112 bicycles, with some of the smallest locations only being able to hold two bikes. This is a good look into how the potential movement of people around campus might influence the style and amount of biking infrastructure seen in specific locations. 
