@@ -50,9 +50,9 @@ My reviewed dataset has 38 observations over 34 different bicycle parking locati
 
 The data I collected through Kobo Toolbox needed a couple of transformations before it could be used for the final analysis work. I had to fix coordinate issues I ran into, fix earlier entries that adding new entries to the toolbox brought up and fix bike capacity estimates.  
 
-I then used Excel to help organize and sort everything and create some graphs as well. I also used excel to calculate occupancy of racks and tried calculating the chi-squared test. With Excel I also was able to transform the data into CSV files so that I could use the data in the interactive map and network analysis.
+I then used Excel to help organize and sort everything and create some graphs as well. I also used Excel to calculate occupancy of racks and tried calculating the chi-squared test. With Excel I also was able to transform the data into CSV files so that I could use the data in the interactive map and network analysis.
 
-Both the original and processed datasets are in the GitHub repository. A more in depth explanation of the decisions, difficulties and limits i had with this data can be found in paradata. 
+Both the original and processed datasets are in the GitHub repository. A more in-depth explanation of the decisions, difficulties and limits I had with this data can be found in paradata. 
 Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/data/raw)) and how your transformation workflow ([`scripts/`]({{ site.github.repository_url }}/tree/{{ site.github.source.branch | default: 'main' }}/scripts)) produced [`_data/findings_summary.csv`]({{ site.github.repository_url }}/blob/{{ site.github.source.branch | default: 'main' }}/_data/findings_summary.csv).
 
 </section>
@@ -61,13 +61,22 @@ Describe the raw data collected ([`data/raw/`]({{ site.github.repository_url }}/
 
 ## 4. Findings
 
+# Bicycle Rack Classification and Design
 
+One of my first challenges I had was identifying and being able to classify the different styles of bike racks across campus in an organized and simple way. I had first included a recording sheet that did not fully incorporate the different types of racks around campus and was far too broad. 
 
-<img src="assets/images/typology/T01_looped_wheel.png"
-     width="400"
-     alt="Looped wheel bike rack">
+This made me want to develop my own typology of the six different bike rack designs seen around campus and based on their characteristics. This classification system became the base for a lot of my later analysis with things like estimating the parking capacity and comparing the distribution of occupancy. 
 
-Communicate your findings in this section. 
+See the typology here: [Bike Rack Typology](typology.md).
+
+# Frequency of Bicycle Rack Design
+
+From the 34 bike rack locations recorded, the most common design was the looped wheel rack, being recorded at 13 different locations excluding locations with multiple styles. 7 of the locations had multiple styles, meaning not all locations could be equally represented as just one design. 
+
+In the graph, it is representing the number of surveyed parking locations associated with each classification and not the total number of each bike rack. 
+
+![Chart description]({{ '/assets/images/Findings/Graph1_Distribution_of_Designs.png' | relative_url }})
+
 
 You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
 
