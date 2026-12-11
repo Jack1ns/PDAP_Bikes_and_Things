@@ -95,14 +95,6 @@ I then used ArcGIS Pro to create more detailed maps that let you visualize the d
 
 The looped wheel rack was found all over campus, but other styles that were less common appeared in more concentrated areas. I am interested in whether the differences show the different time periods in which development around campus happened. It is hard to determine such a thing without having the rack installation dates.
 
-#### Distribution of Bicycle Parking Capacity
-![Distribution of bicycle parking capacity](assets/images/Findings/Map3_bike_rack_capacity_vs_locks_left.png)
-*Map 2. Estimated bicycle parking capacity at surveyed locations, represented by differently sized circles.*
-
-This map helps show how parking capacity of racks is unevenly distributed across campus. The largest location is near athletics and could hold roughly 112 bicycles, with some of the smallest locations only being able to hold two bikes. This is a good look into how the potential movement of people around campus might influence the style and amount of biking infrastructure seen in specific locations. 
-
-These maps also only represent the locations i surveyed, instead of a complete look at every rack on campus. Capacity has also been based on my estimates made from typology data.
-
 ### 4.3 Observed Use of Bicycle Infrastructure
 
 #### Occupancy by Rack Design
@@ -149,7 +141,13 @@ My findings showed that 50% of larger bike rack locations had locks around compa
 ![Bike rack capacity compared to locks left behind](assets/images/Findings/Map3_bike_rack_capacity_vs_locks_left.png)
 *Map 3. Bike rack parking capacity represented by circle size, and the recorded number of locks left behind.*
 
-Mapping these two data points together let me look into the relationship between the two. Looking at the location with a capacity of 1112 bikes had 16 locks left behind, but other locations with a capacity of 100 had no locks left behind. It was interesting to see that larger parking spaces did not directly relate to locks left behind. 
+I was first going to only map the distribution of bike parking capacity around the campus but when putting the map together i thought it would be interesting to combine it with the number of locks left behind instead of just having two separate maps. 
+
+The map shows the distribution of bike parking capacity across campus. some locations can hold over 100 bikes while other ones are only able to hold two. this relationship shows that some of the larger parking's spots had less left over locks which you might assume to be t he opposite. 
+
+The map let me have a look into the relationship that i used on my chi-squared test as well. although it looks like there could be a relationship through the map the tests did not bring up and significant association. 
+
+I combined the data in order to actually show relationships visually rather than just through data and calculations so that my maps would have more of a purpose than just showing where points were.
 
 ### 4.5 Exploring Relationships Through Network Analysis
 
@@ -220,4 +218,4 @@ I think one of the biggest things I learnt was how much my design choices influe
 
 A closer look at my explanation and of my processes, decisions, mistakes and the limitations I experienced in this process can be seen in my [Paradata]({{ '/paradata/' | relative_url }}). section
 
-
+</section>
