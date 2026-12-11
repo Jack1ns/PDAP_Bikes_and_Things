@@ -178,6 +178,39 @@ The second network had 26 parking locations, 13 characteristics and 69 relations
 | Average degree of parking locations | 2.65 |
 | Bipartite network density | 20.41% |
 
+#### Network Projections and Co-occurrence
+
+I also messed around with projecting based on characteristics. I projected the network onto bicycle parking locations. This let me look at which characteristics happened together at the same parking location. 
+
+![Projection of material traces and characteristics](assets/images/Findings/material_trace_projection.png)
+
+This projection had 13 nodes and 44 edges, and each one had at least one shared connection. Signs and barriers had connections to 11 other characteristics, and locks and the covered parking locations both had 10 connections. 
+
+![Adjacency matrix of material characteristics](assets/images/Findings/material_trace_matrix.png)
+
+These networks made some interesting connections: all three locations that had worn grass and dirt also had rack damage. This happened at two locations near Herzberg Laboratories and one near the Minto Building. 
+
+These networks I made and the different data sets I used made me realize that the most important part of a network is actually deciding which relationships should be included because they influence the final results and patterns that are shown. The second network I made was way more useful for my research question, and it let me look into the relationships between material characteristics instead of just nearby transportation routes, which were pretty obvious without needing a network.
+
+### 4.6 Changes Between Observations
+
+even though most of my observations did not include return visits i tried to return to a couple of them. 
+
+| Location | Bicycles: first visit | Bicycles: second visit | Locks: first visit | Locks: second visit |
+|---|---:|---:|---:|---:|
+| Pigiarvik | 0 | 2 | 3 | 3 |
+| Loeb | 0 | 9 | 1 | 2 |
+| Herzberg Laboratories | 2 | 9 | 1 | 1 |
+| Nicol Building | 4 | 4 | 0 | 0 |
+| **Total** | **6** | **24** | **5** | **6** |
+
+The changes between my observations helped me see how difficult it can be to actually understand the use of bicycle infrastructure from just one visit. Over the revisited locations i recorded 6 bicycles during my first visits and then 24 on my second visit. And the number of locks changed from 5 to 6.
+
+This is why I stuck with my first visits throughout most of my data analysis because of how different each visit can be. 
+
+
+
+
 
 
 
