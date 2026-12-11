@@ -208,44 +208,16 @@ The changes between my observations helped me see how difficult it can be to act
 
 This is why I stuck with my first visits throughout most of my data analysis because of how different each visit can be. 
 
+### 4.7 Overall Findings and Limitations
+
+During this project I began to look at bike racks a bit differently. Instead of just seeing them as a part of infrastructure on campus that is just a thing that lets people park their bikes at i started to look at them as more of objects that have evidence of human activity and their interaction with campus's built environment. 
+
+The design and distribution of bike racks give a good look at how bike parking has been organized across the campus with things like locks, damage and other physical traces; they all give different ways of seeing how people interact in these spaces. This also made bike racks appear as a point of transition between biking and walking, and although I was not able to actually track people's movements, it still showed good evidence of how people move.
+
+Unfortunately, my conclusions are a bit limited because of how thoroughly my data was recorded with things like recordings being done at different times and dates, and I was unable to actually revisit all the locations. It would also have helped if I could have found the dates at which bike racks were being installed or interviewed cyclists to get a closer understanding of why a biker might pick one location over the other. 
+
+I think one of the biggest things I learnt was how much my design choices influenced results. The categories I made with the information that I recorded and the times I visited all influenced my final data and somewhat limited the findings I was able to have. In some cases like the first network, I made it work successfully, but the final results just didn't tell me enough information to be useful for my research question. This made me realize that some of the data I decided to include could have been recorded in a more thorough way and been directed towards my research question better. 
+
+A closer look at my explanation and of my processes, decisions, mistakes and the limitations I experienced in this process can be seen in my [Paradata]({{ '/paradata/' | relative_url }}). section
 
 
-
-
-
-
-You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
-
-<table>
-  <thead>
-    <tr>
-      <th>Category</th>
-      <th>Count</th>
-      <th>Key Observation</th>
-    </tr>
-  </thead>
-  <tbody>
-    {% for row in site.data.findings_summary %}
-    <tr>
-      <td>{{ row.category }}</td>
-      <td>{{ row.count }}</td>
-      <td>{{ row.observation }}</td>
-    </tr>
-    {% endfor %}
-  </tbody>
-</table>
-
-<!-- To add a chart uploaded to assets/images/, uncomment and update the filename:
-![Chart description]( 'assets/images/my-chart.png' )
--->
-
-</section>
-
-<!-- To add a 3d model on any of the .md pages, copy and paste this line (uncommented of course) where you want it:
-
-{% include model-viewer.html
-   file="your_model_file.glb"
-   alt="3D scan of a human thoracic vertebra (T5 or T6)"
-   caption="Figure 1: Interactive 3D mesh of human thoracic vertebra T5/T6 (drag to rotate, scroll to zoom)." %}
-
--->
