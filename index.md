@@ -90,7 +90,9 @@ One of the things I was interested in looking at was how different styles of bik
 I then used ArcGIS Pro to create more detailed maps that let you visualize the different details of the data collected.
 
 
+<ins>Distribution of the different bike rack styles</ins> 
 
+The looped wheel rack was found all over campus, but other styles that were less common appeared in more concentrated areas. I am interested in if the differences show the different time periods in which development around campus happened. It is hard to determine such a thing without having the rack installation dates.
 
 
 
