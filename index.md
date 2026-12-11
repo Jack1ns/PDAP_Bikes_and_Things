@@ -103,6 +103,28 @@ This map helps show how parking capacity of racks is unevenly distributed across
 
 These maps also only represent the locations i surveyed, instead of a complete look at every rack on campus. Capacity has also been based on my estimates made from typology data.
 
+### 4.3 Observed Use of Bicycle Infrastructure
+
+#### Occupancy by Rack Design
+
+I wanted to look at if styles of bike racks were used more than others. I calculated occupancy by dividing the number of bicycles seen at racks by my estimated capacity. I then compared the occupancy of the different styles using the first visits with the capacity data (33 locations).
+
+![Average observed occupancy by bicycle rack design](assets/images/Findings/Graph2_Occupancy_by_design.png)
+*Figure 2. Average observed occupancy by bicycle parking location style. The sample size for each category is shown in brackets.*
+
+The rectangle rack had the highest occupancy at 25%, then the locations with multiple styles at 20.9% and the diamond wheel racks had 20.2%, but it must be noted that the rectangular rack category is only being represented by one location. The most common style (looped wheel rack) had an average observed occupancy of 15.3% over 12 locations. 
+
+Without more data and a longer period of observation recording, it is hard to actually say if bikers prefer one style over another. It is also hard to say because all these other variables like the locations, accessibility, nearby buildings, and the time the observations were made could influence how many bikes are there at a given time.
+
+#### Occupancy and Shelter
+
+I also wanted to look into if covered bike rack locations looked to be more used than uncovered locations.
+
+![Average occupancy by parking shelter](assets/images/Findings/Graph4_Occupancy_compared_to_shelter.png)
+*Figure 3. Average observed occupancy at covered and uncovered parking locations, using 33 first visits.*
+
+Covered racks had an average occupancy of 20.8% compared to 15.5% at uncovered locations, which is a 5.3 percent difference. Since I collected my data later in the year, I thought it would influence where people parked a lot more. 
+
 
 
 You might also wish to create a table summarizing your findings; the table below is generated automatically from `_data/findings_summary.csv` which you can modify as appropriate. If you don't want the table, delete its html from `index.md`:
