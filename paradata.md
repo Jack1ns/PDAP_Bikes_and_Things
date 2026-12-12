@@ -64,6 +64,9 @@ I really wanted to include the network analysis in this project after we looked 
 
 Because I wasn't happy with this data, I went back to the drawing board and thought about how the physical characteristics and material traces I recorded could be connected. This network ended up being a lot more interesting but way more confusing to make. One of the things this showed that I hadn't noticed before was how all three of the locations with worn grass or dirt also had major damage to the rack itself. 
 
+see more about how i did some of this in the [Tools Index](/tools/index.md)
+
+
 ## 4. Communicating Findings on a One-Page Website
 
 I first tried to do a lot more with this website, trying to learn how to code stuff to make it look nice and fancy like trying to make my ArcGIS maps in the embedded map. I very quickly realized that I would not be able to learn how to code in two days and was spending way too much time trying to learn how to do things that I could do in other mapping software. 
