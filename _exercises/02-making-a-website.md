@@ -5,12 +5,12 @@ date: 2026-10-22
 skill: "static websites"
 ---
 
-# Static Websites
-
-I followed the tutorial at...
 
 
 ## Fails
+
+I was unable to make my maps and graphs fit to the page. I'm sure it would have been pretty easy to find out how to fix this but I had to get it done and submit the project, so unfortunately the images included don't look as nice as I was hoping.
+
 
 <ins>Trying to add a new page:</ins>
 
