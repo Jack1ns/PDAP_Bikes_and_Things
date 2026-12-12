@@ -86,3 +86,5 @@ I think I should have spent more time really thinking my recording sheet through
 I also think I could have planned this project out a lot better. Unfortunately, I was not able to envision my end goal of the project and really define what I was hoping to find until later on. Coming from that geographical point of view really skewed my thinking process early on in how my recording sheet was made and just made it difficult to understand what I even wanted to find. I am very happy that I stuck with this class although it was not what I was expecting; it was a much harder course than I thought it would be, but I think I learnt a lot from it and using git hub the whole way through was an unexpected but useful tool I will continue to use.
 
 Going into this course, I definitely had more of a mindset of how the final product looks, but by the end I definitely have a newfound understanding of finding out how things work and exploring routes and making mistakes and recording those findings to help learn from everything and show what has been done. 
+
+[My weekly PDAP updates](https://github.com/Jack1ns/Personal-Digital-Archaeology-Project-PDAP-).
