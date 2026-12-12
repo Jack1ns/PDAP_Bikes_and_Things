@@ -34,6 +34,7 @@ Towards the end of my project I also realized that I should have included more f
 
 A big problem I had was recording locations with KoboToolbo on my phone and thought there was a bug with it. A lot later I had realized that I don't usually allow applications on my phone to access my location. The problem was that I was not able to record the location easily when filling out a form. This made me have to use another map app to get my coordinates, which was very slow; for my later recordings, I ended up just taking pictures and field notes and then going back into KoboToolbox later in the day and adding all the information on a computer where I could drop a pin easily. I also had an issue with the other mapping software that I was recording location with that made one of my coordinate points not negative when it should be. Example: 45.385992 75.693457 was what I recorded, but the actual point was 45.385992 -75.693457. 
 
+I talked and gave more info about my data collection in my [Data index](/data/index.md)
 
 ## 3. Collecting & Transforming the Data
 
