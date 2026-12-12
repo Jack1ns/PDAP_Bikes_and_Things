@@ -24,4 +24,9 @@ i walked around campus and sometimes even biked around recording groups of bike 
 
 I had a couple issues with this tool, especially trying to record locations on my phone as i explained in the [paradata](../paradata.md).. i also realized my first recording styles were too broad, so I made my own [typology](../typology.md). 
 
+## Sources
+
+- Billings Estate recording exercise and September 21 HIST3000A lecture.
+- [KoboToolbox](https://www.kobotoolbox.org/).
+- [My weekly PDAP updates](https://github.com/Jack1ns/Personal-Digital-Archaeology-Project-PDAP-).
 
