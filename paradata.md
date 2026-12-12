@@ -7,7 +7,9 @@ permalink: /paradata/
 
 i was surpised during this project about how much the data changed from when i first came up with the idea to when i actually started analyzing it. I started this project with a geographical point of view and a lot of my ideas and decisions changed as i started thinking more about the archaeological aspect of things. 
 
-my [working PDAP repository](https://github.com/Jack1ns/Personal-Digital-Archaeology-Project-PDAP-) has my brainstorming and weekly updates from earlier in the semester. I want to include those to help show my original thinking and the progression this project saw. a lot of this project did develop quickly towards the end of the semester as i found my self getting caught up in all the other work from this class and others resulting in a bit of a last push to geth this done. 
+my [working PDAP repository](https://github.com/Jack1ns/Personal-Digital-Archaeology-Project-PDAP-) 
+has my brainstorming and weekly updates from earlier in the semester. I want to include those to help show my original thinking and the progression this project saw. a lot of this project did develop quickly towards the end of the semester as i found my self getting caught up in all the other work from this class and others resulting in a bit of a last push to geth this done. 
+
 ---
 
 ## 1. Defining the Question
